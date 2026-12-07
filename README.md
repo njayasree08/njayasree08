@@ -1,6 +1,6 @@
 # 👋 Hi, I'm **Jayasree N**
 
-### 💻 B.Tech CSE | AI & Data Analytics | Aspiring Data Analyst & AI Developer
+### 💻 B.Tech CSE | AI & Data Analytics | Aspiring Data Analyst | Full Stack Develop
 
 Welcome to my GitHub profile! I'm a passionate **Computer Science student** specializing in **Artificial Intelligence** and **Data Analytics**. I enjoy transforming ideas into practical applications, exploring emerging technologies, and building solutions to real-world problems.
 
