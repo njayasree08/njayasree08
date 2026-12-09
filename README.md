@@ -61,6 +61,11 @@ Welcome to my GitHub profile! I'm a passionate **Computer Science student** spec
 
 ---
 
+### Resume
+[Internship_Resume_Template.pdf](https://github.com/user-attachments/files/36111114/Internship_Resume_Template.pdf)
+
+---
+
 ## 📚 Currently Learning
 
 - 📈 **Data Analytics and Visualization**
