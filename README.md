@@ -95,9 +95,9 @@ I'm interested in:
 
 ---
 
-## ✨ My Developer Motto
+## ✨ Explore my profilo here
 
-> *"Learn continuously, build practically, innovate creatively, and turn ideas into impactful solutions."*
+[> *"Learn continuously, build practically, innovate creatively, and turn ideas into impactful solutions."*](https://personalprofilo.vercel.app/)
 
 ---
 
